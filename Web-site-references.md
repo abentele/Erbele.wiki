@@ -2,3 +2,4 @@ Erbele is referenced by this web pages:
 - https://de.wikipedia.org/wiki/Erbele
 - https://de.wikipedia.org/wiki/Liste_von_HTML-Editoren
 - https://de.wikipedia.org/wiki/Liste_von_Texteditoren
+- https://www.macwelt.de/a/profi-software-auf-dem-mac-open-source-alternativen,3438803
