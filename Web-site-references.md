@@ -7,3 +7,4 @@ Erbele is referenced by this web pages:
 - http://www.pop.shijima.jp/erbele/
 - https://www.maketecheasier.com/software/erbele/
 - https://www.reddit.com/r/osx/comments/7ff7vi/moved_to_sierra_and_fraise_text_editor_no_longer/
+- https://ipdb.at/liste-des-html-editors/
