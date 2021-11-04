@@ -1,3 +1,5 @@
 This github API call returns metadata (with download counts included) for all releases:
 
 GET https://api.github.com/repos/abentele/Erbele/releases
+
+curl https://api.github.com/repos/abentele/Erbele/releases | jq  '[.[] | {tag_name: .tag_name, download_count: .assets[0].download_count}]'
